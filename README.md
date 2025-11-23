@@ -194,3 +194,4 @@ This project is licensed under the ISC License.
 - UI/UX design inspiration
 - Open source libraries and frameworks
 
+# GymAppProject

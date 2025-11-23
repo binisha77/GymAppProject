@@ -22,7 +22,7 @@ const Modal = () => {
               This application is deployed on Render, which may cause slower performance. 
               If you experience delays, please visit my{" "}
               <a
-                href="https://github.com/pus-paa/GymApp"
+                href="https://github.com/binisha77/GymAppProject.git"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gym-red hover:text-gym-red-light underline"
